@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather API</title>
+    <link rel="stylesheet" href="weatherapi.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h2>Weather App</h2>
+
+      <input type="text" id="city" placeholder="Enter City Name" />
+
+      <br/>
+
+      <button onclick="getWeather()">Search</button>
+
+      <div id="result">
+        <h3 id="cityName"></h3>
+
+        <p>Temperature : <span id="temp"></span> °C</p>
+
+        <p>Weather : <span id="weather"></span></p>
+
+        <p>Humidity : <span id="humidity"></span>%</p>
+
+        <p>Wind Speed : <span id="wind"></span> km/h</p>
+
+        <p>Pressure : <span id="pressure"></span> hPa</p>
+      </div>
+    </div>
+  </body>
+  <script src="weather api.js"></script>
+</html>
